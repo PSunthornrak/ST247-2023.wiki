@@ -1,1 +1,1 @@
-Welcome to the ST247-2023 wiki!
+ST247-Basic Financial (TH)-2023
